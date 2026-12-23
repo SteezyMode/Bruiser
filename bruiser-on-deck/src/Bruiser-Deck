@@ -1,0 +1,4 @@
+#!/bin/bash
+cd "$HOME/.local/share/bruiser-deck" || exit 1
+export PATH="$PATH:/opt/tailscale:/usr/bin:/usr/local/bin"
+exec /usr/bin/python3 -I deck.py

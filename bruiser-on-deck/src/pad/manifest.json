@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Bruiser on Deck • Jellyfin controls","version":"1.0.0","background":{"service_worker":"exit.js"},"content_scripts":[{"matches":["https://media.monumentrisk.com/*"],"js":["buttons.js"],"run_at":"document_start"}]}
