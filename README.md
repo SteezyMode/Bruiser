@@ -1,19 +1,47 @@
-# Bruiser • Start here
+# Bruiser
 
-**[Bruiser on Deck](bruiser-on-deck/)** · [Restore instructions](bruiser-on-deck/#restore-from-the-optiplex) · [Download ZIP](https://github.com/SteezyMode/Bruiser-Recovery/archive/refs/heads/main.zip)
+Personal self-hosted entertainment system for Linux,
+Steam Deck and web browsers.
 
-[![Bruiser on Deck](bruiser-on-deck/src/artwork/wide.png)](bruiser-on-deck/)
+**Stable household baseline: December 23, 2026**
 
-This private repo holds the Steam Deck client and its installer. The ZIP includes the launcher, Downloads, Jellyfin controls and Steam artwork. It does not contain a backup of the OptiPlex server, media, game saves or logins.
+## Downloads
 
-## Where do I go?
+| Component | Download |
+|---|---|
+| Bruiser Desktop | [Linux installer (.deb)](https://github.com/SteezyMode/OptiplexNow/releases/tag/household-2026-12-23) |
+| Bruiser on Deck | [Installer ZIP](https://github.com/SteezyMode/Bruiser/releases/tag/deck-2026-12-23) |
+| Bruiser Host & Relay | [Encrypted recovery archives](https://github.com/SteezyMode/Bruiser/releases/tag/working-2026-12-23) |
+| Bruiser Web | [Open Bruiser](https://bruiser.monumentrisk.com) |
 
-| I want to… | Open |
-| --- | --- |
-| Set up a Deck or restore its launcher | [Bruiser on Deck](bruiser-on-deck/) |
-| Get the desktop Bruiser app | [Desktop releases](https://github.com/SteezyMode/OptiplexNow/releases/latest) |
-| Work on the desktop app or server | [Bruiser, formerly OptiPlex NOW](https://github.com/SteezyMode/OptiplexNow) |
-| Find the 4070M boot fix or Epson remote | [OptiPlex tools](https://github.com/SteezyMode/optiplextools) |
-| Work on subtitles | [SubHub](https://github.com/SteezyMode/bruiser-subhub) |
-| Find the creative workstation app | [OptiPlex Studio](https://github.com/SteezyMode/OptiplexStudio) |
-| Review project ownership and release plans | [OptiPlex Suite](https://github.com/SteezyMode/OptiplexSuite) |
+## What Bruiser does
+
+- Games: Steam streaming through Wolf and Moonlight.
+- Videos: Jellyfin.
+- Downloads: integrated search and download management.
+- Music: Droppedneedle.
+- System: remote power, monitoring and hardware controls.
+
+Access is intended for the trusted household tailnet.
+
+## Installation and recovery
+
+- [Desktop installer and source](https://github.com/SteezyMode/OptiplexNow)
+- [Steam Deck installation](bruiser-on-deck/README.md)
+- [Host and relay recovery](https://github.com/SteezyMode/Bruiser/releases/tag/working-2026-12-23)
+
+Recovery archives are encrypted configuration backups,
+not complete disk images or media and game-library backups.
+Keep the recovery passphrases separately.
+
+## Related projects
+
+- [SubHub](https://github.com/SteezyMode/bruiser-subhub)
+- [OptiPlex Tools](https://github.com/SteezyMode/optiplextools)
+- [OptiPlex Studio](https://github.com/SteezyMode/OptiplexStudio)
+
+## Project status
+
+Personal household software. The December 2026 baseline
+is retained as the recommended working version.
+Development can continue independently of these downloads.
